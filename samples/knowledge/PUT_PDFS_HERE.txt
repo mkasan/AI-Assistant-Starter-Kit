@@ -1,0 +1,4 @@
+Drop example PDFs here (optional).
+
+We ship this folder empty to avoid copyright issues.
+To test quickly, add any PDF you own (e.g., a report, policy, notes) and upload it into a Knowledge Collection in the Web UI.
